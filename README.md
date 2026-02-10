@@ -68,6 +68,6 @@ When a delivery request is created:
 
 ```bash
 git clone <your-repo-url>
-cd campus-delivery-system
+cd SwiftCart
 npm install
 npm run dev
