@@ -1,0 +1,172 @@
+{
+  "items": [
+    {
+      "id": "item_001",
+      "name": "A4 Notebook Bundle",
+      "category": "Stationery",
+      "pickupLocationId": "loc_store",
+      "weightKg": 0.6,
+      "fragile": false,
+      "maxQuantity": 5,
+      "available": true
+    },
+    {
+      "id": "item_002",
+      "name": "Engineering Drawing Kit",
+      "category": "Stationery",
+      "pickupLocationId": "loc_store",
+      "weightKg": 1.1,
+      "fragile": true,
+      "maxQuantity": 2,
+      "available": true
+    },
+    {
+      "id": "item_003",
+      "name": "Data Structures Textbook",
+      "category": "Books",
+      "pickupLocationId": "loc_library",
+      "weightKg": 1.4,
+      "fragile": false,
+      "maxQuantity": 1,
+      "available": true
+    },
+    {
+      "id": "item_004",
+      "name": "Physics Lab Coat",
+      "category": "Lab Equipment",
+      "pickupLocationId": "loc_lab",
+      "weightKg": 0.9,
+      "fragile": false,
+      "maxQuantity": 1,
+      "available": true
+    },
+    {
+      "id": "item_005",
+      "name": "Arduino Starter Kit",
+      "category": "Electronics",
+      "pickupLocationId": "loc_lab",
+      "weightKg": 0.8,
+      "fragile": true,
+      "maxQuantity": 1,
+      "available": true
+    },
+    {
+      "id": "item_006",
+      "name": "Hostel Parcel",
+      "category": "Parcel",
+      "pickupLocationId": "loc_admin",
+      "weightKg": 2.5,
+      "fragile": false,
+      "maxQuantity": 1,
+      "available": true
+    },
+    {
+      "id": "item_007",
+      "name": "Calculator",
+      "category": "Electronics",
+      "pickupLocationId": "loc_store",
+      "weightKg": 0.3,
+      "fragile": true,
+      "maxQuantity": 2,
+      "available": true
+    },
+    {
+      "id": "item_008",
+      "name": "Chemistry Record Book",
+      "category": "Books",
+      "pickupLocationId": "loc_library",
+      "weightKg": 0.7,
+      "fragile": false,
+      "maxQuantity": 2,
+      "available": true
+    },
+    {
+      "id": "item_009",
+      "name": "Sports Equipment Bag",
+      "category": "Sports",
+      "pickupLocationId": "loc_sports",
+      "weightKg": 3.2,
+      "fragile": false,
+      "maxQuantity": 1,
+      "available": true
+    },
+    {
+      "id": "item_010",
+      "name": "Project Report Printout",
+      "category": "Documents",
+      "pickupLocationId": "loc_admin",
+      "weightKg": 0.4,
+      "fragile": true,
+      "maxQuantity": 3,
+      "available": true
+    }
+  ],
+
+  "locations": [
+    {
+      "id": "loc_store",
+      "name": "Campus Store",
+      "type": "Store"
+    },
+    {
+      "id": "loc_library",
+      "name": "Central Library",
+      "type": "Library"
+    },
+    {
+      "id": "loc_lab",
+      "name": "Lab Block",
+      "type": "Academic"
+    },
+    {
+      "id": "loc_admin",
+      "name": "Admin Office",
+      "type": "Administrative"
+    },
+    {
+      "id": "loc_sports",
+      "name": "Sports Complex",
+      "type": "Recreation"
+    },
+    {
+      "id": "loc_hostel",
+      "name": "Hostel Area",
+      "type": "Residential"
+    }
+  ],
+
+  "deliveryPartners": [
+    {
+      "id": "dp_001",
+      "name": "Aarav",
+      "currentLocationId": "loc_hostel",
+      "maxCarryWeightKg": 4.0,
+      "canHandleFragile": true,
+      "available": true
+    },
+    {
+      "id": "dp_002",
+      "name": "Meera",
+      "currentLocationId": "loc_library",
+      "maxCarryWeightKg": 3.0,
+      "canHandleFragile": false,
+      "available": true
+    },
+    {
+      "id": "dp_003",
+      "name": "Rohan",
+      "currentLocationId": "loc_lab",
+      "maxCarryWeightKg": 5.0,
+      "canHandleFragile": true,
+      "available": true
+    },
+    {
+      "id": "dp_004",
+      "name": "Isha",
+      "currentLocationId": "loc_store",
+      "maxCarryWeightKg": 2.5,
+      "canHandleFragile": true,
+      "available": true
+    }
+  ]
+}
