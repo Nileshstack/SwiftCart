@@ -67,7 +67,7 @@ When a delivery request is created:
 ## 🚀 Getting Started (Local Setup)
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Nileshstack/SwiftCart.git>
 cd SwiftCart
 npm install
 npm run dev
